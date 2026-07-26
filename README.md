@@ -82,7 +82,7 @@ A full `scikit-learn Pipeline` was constructed, integrating the preprocessing st
 
 While the **Linear Regression** model achieved an R2 score of 1.00, this result is often indicative of data leakage or an overfitted model that may not generalize well. For a more reliable and robust solution, the **Tuned Random Forest Regressor** is recommended.
 
-**Recommendation:** The **Tuned Random Forest Regressor**
+**Note:** Although the predictions closely follow the ideal line, an almost perfect fit can sometimes indicate target leakage or overly correlated input features. Therefore, the tuned Random Forest model was selected as the recommended model because it demonstrated strong performance while also being validated using cross-validation.
 
 **Justification:**
 *   Achieved a very strong R2 of **0.99** on the test set, demonstrating excellent predictive power.
